@@ -1,0 +1,2325 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "student@test.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 2,
+      "email": "teacher@test.com",
+      "password": "123456",
+      "role": "teacher"
+    },
+    {
+      "id": 3,
+      "email": "student@fh.com",
+      "password": "12345",
+      "role": "student"
+    },
+    {
+      "id": 4,
+      "email": "student2@fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 5,
+      "email": "student12@fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 6,
+      "email": "student23@fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 7,
+      "email": "student@test-fh2",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 8,
+      "email": "tina@fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 9,
+      "email": "sara3.fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 10,
+      "email": "tech@fh.com",
+      "password": "12345",
+      "role": "teacher"
+    },
+    {
+      "id": 11,
+      "email": "stu@fh.com",
+      "password": "12345",
+      "role": "student"
+    },
+    {
+      "id": 12,
+      "email": "tech2@fh.com",
+      "password": "12345",
+      "role": "teacher"
+    },
+    {
+      "id": 13,
+      "email": "stu2@fh.com",
+      "password": "12345",
+      "role": "student"
+    },
+    {
+      "id": 14,
+      "email": "student-test@fh.com",
+      "password": "12345",
+      "role": "student"
+    },
+    {
+      "id": 15,
+      "email": "teacher-test@fh.com",
+      "password": "12345",
+      "role": "teacher"
+    },
+    {
+      "id": 16,
+      "email": "ps@fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 17,
+      "email": "teacher@fh.com",
+      "password": "123456",
+      "role": "teacher"
+    },
+    {
+      "id": 18,
+      "email": "ps2@fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 19,
+      "email": "stu@fh-edu.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 20,
+      "email": "newteacher@fh.com",
+      "password": "123456",
+      "role": "teacher"
+    },
+    {
+      "id": 21,
+      "email": "newstudent@fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 22,
+      "email": "sara@fh.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": 23,
+      "email": "ehsan@gmail.com",
+      "password": "12345",
+      "role": "student"
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "title": "FizzBuzz",
+      "slug": "fizzbuzz",
+      "description": "Implement a resilient FizzBuzz helper that returns the expected label for any integer input.",
+      "details": [
+        "Expose a function fizzbuzz(n) inside solution.py. The grader imports this function directly.",
+        "Return 'Fizz' for multiples of 3, 'Buzz' for multiples of 5, and 'FizzBuzz' when both rules apply.",
+        "Represent all other values as strings of the original number, including negatives.",
+        "Treat zero as a special case that returns the string '0'."
+      ],
+      "origin": "builtin"
+    },
+    {
+      "id": 2,
+      "title": "CSV Statistics",
+      "slug": "csv-stats",
+      "description": "Provide statistical helper functions to analyse numeric CSV rows.",
+      "details": [
+        "Implement calculate_mean(values), calculate_median(values) and calculate_std(values) in solution.py.",
+        "Accept a list of numeric values (already parsed from CSV) and return floats.",
+        "When the list is empty, return 0 for mean, median and standard deviation.",
+        "Use the population standard deviation formula (divide by N, not N-1)."
+      ],
+      "origin": "builtin"
+    },
+    {
+      "id": 3,
+      "title": "Vector2D",
+      "slug": "vector2d",
+      "description": "Build a small 2D vector utility that supports common math operations.",
+      "details": [
+        "Define a Vector2D class in solution.py with x and y attributes.",
+        "Implement vector addition, subtraction and scalar multiplication using Python operators.",
+        "Provide helper methods length() for magnitude and dot(other) for the dot product.",
+        "Ensure the class uses standard Python dunder methods so the tests can compare vectors directly."
+      ],
+      "origin": "builtin"
+    }
+  ],
+  "submissions": [
+    {
+      "id": 1,
+      "userId": 1,
+      "assignmentId": 1,
+      "filename": "1763414968056-solution (2).zip",
+      "status": "failed",
+      "createdAt": "2025-11-17T21:29:28.065Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "assignmentId": 2,
+      "filename": "1763415218829-solution_csv_stats.zip",
+      "status": "failed",
+      "createdAt": "2025-11-17T21:33:38.833Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "assignmentId": 3,
+      "filename": "1763415249616-solution_vector2d.zip",
+      "status": "failed",
+      "createdAt": "2025-11-17T21:34:09.618Z"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "assignmentId": 1,
+      "filename": "1763415671976-fizz.zip",
+      "status": "completed",
+      "createdAt": "2025-11-17T21:41:11.986Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "assignmentId": 2,
+      "filename": "1763415683858-csv.zip",
+      "status": "failed",
+      "createdAt": "2025-11-17T21:41:23.859Z"
+    },
+    {
+      "id": 6,
+      "userId": 1,
+      "assignmentId": 3,
+      "filename": "1763415695875-vector.zip",
+      "status": "completed",
+      "createdAt": "2025-11-17T21:41:35.876Z"
+    },
+    {
+      "id": 7,
+      "userId": 1,
+      "assignmentId": 2,
+      "filename": "1763415935503-csv.zip",
+      "status": "completed",
+      "createdAt": "2025-11-17T21:45:35.505Z"
+    },
+    {
+      "id": 8,
+      "userId": 3,
+      "assignmentId": 1,
+      "filename": "1763417286789-fizz.zip",
+      "status": "completed",
+      "createdAt": "2025-11-17T22:08:06.804Z"
+    },
+    {
+      "id": 9,
+      "userId": 1,
+      "assignmentId": 1,
+      "filename": "1763935057826-fizz.zip",
+      "status": "failed",
+      "createdAt": "2025-11-23T21:57:37.831Z"
+    },
+    {
+      "id": 10,
+      "userId": 1,
+      "assignmentId": 1,
+      "filename": "1763935260958-fizz.zip",
+      "status": "failed",
+      "createdAt": "2025-11-23T22:01:00.971Z"
+    },
+    {
+      "id": 11,
+      "userId": 1,
+      "assignmentId": 2,
+      "filename": "1763935293685-csv.zip",
+      "status": "failed",
+      "createdAt": "2025-11-23T22:01:33.686Z"
+    },
+    {
+      "id": 12,
+      "userId": 1,
+      "assignmentId": 3,
+      "filename": "1763935332318-vector.zip",
+      "status": "completed",
+      "createdAt": "2025-11-23T22:02:12.320Z"
+    },
+    {
+      "id": 13,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763935394033-fizz.zip",
+      "status": "befriedigend",
+      "createdAt": "2025-11-23T22:03:14.035Z"
+    },
+    {
+      "id": 14,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763935751466-csv.zip",
+      "status": "befriedigend",
+      "createdAt": "2025-11-23T22:09:11.470Z"
+    },
+    {
+      "id": 15,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763935811321-fizz.zip",
+      "status": "befriedigend",
+      "createdAt": "2025-11-23T22:10:11.324Z"
+    },
+    {
+      "id": 16,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763968968523-csv_0p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:22:48.534Z"
+    },
+    {
+      "id": 17,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763968978262-csv_25p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:22:58.270Z"
+    },
+    {
+      "id": 18,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763968985462-csv_50p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:23:05.469Z"
+    },
+    {
+      "id": 19,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763968994139-csv_75p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:23:14.143Z"
+    },
+    {
+      "id": 20,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763969001460-csv_100p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:23:21.472Z"
+    },
+    {
+      "id": 21,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763969765876-csv_0p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:36:05.884Z"
+    },
+    {
+      "id": 22,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763969773894-csv_25p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:36:13.898Z"
+    },
+    {
+      "id": 23,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763969780264-csv_50p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:36:20.276Z"
+    },
+    {
+      "id": 24,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763969787365-csv_75p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:36:27.376Z"
+    },
+    {
+      "id": 25,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763969792996-csv_100p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:36:33.001Z"
+    },
+    {
+      "id": 26,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763969910846-fizzbuzz_0p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:38:30.852Z"
+    },
+    {
+      "id": 27,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763969918505-fizzbuzz_17p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:38:38.510Z"
+    },
+    {
+      "id": 28,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763969931127-fizzbuzz_33p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:38:51.175Z"
+    },
+    {
+      "id": 29,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763969952334-fizzbuzz_67p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:39:12.345Z"
+    },
+    {
+      "id": 30,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763969961889-fizzbuzz_100p.zip",
+      "status": "completed",
+      "createdAt": "2025-11-24T07:39:21.934Z"
+    },
+    {
+      "id": 31,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763970311617-fizzbuzz_0p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:45:11.630Z"
+    },
+    {
+      "id": 32,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763970320864-fizzbuzz_17p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:45:20.875Z"
+    },
+    {
+      "id": 33,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763970329076-fizzbuzz_33p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:45:29.080Z"
+    },
+    {
+      "id": 34,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763970336968-fizzbuzz_50p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:45:36.996Z"
+    },
+    {
+      "id": 35,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763970347548-fizzbuzz_67p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:45:47.565Z"
+    },
+    {
+      "id": 36,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763970355756-fizzbuzz_100p.zip",
+      "status": "completed",
+      "createdAt": "2025-11-24T07:45:55.759Z"
+    },
+    {
+      "id": 37,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763970430076-csv_0p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:47:10.083Z"
+    },
+    {
+      "id": 38,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763970438922-csv_25p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:47:18.928Z"
+    },
+    {
+      "id": 39,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763970445494-csv_50p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:47:25.505Z"
+    },
+    {
+      "id": 40,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763970451571-csv_75p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T07:47:31.585Z"
+    },
+    {
+      "id": 41,
+      "userId": 4,
+      "assignmentId": 2,
+      "filename": "1763970458932-csv_100p.zip",
+      "status": "completed",
+      "createdAt": "2025-11-24T07:47:38.946Z"
+    },
+    {
+      "id": 42,
+      "userId": 4,
+      "assignmentId": 1,
+      "filename": "1763982211029-fizzbuzz_17p.zip",
+      "status": "failed",
+      "createdAt": "2025-11-24T11:03:31.042Z"
+    },
+    {
+      "id": 43,
+      "userId": 1,
+      "assignmentId": 1,
+      "filename": "1763999455283-fizzbuzz_100p.zip",
+      "status": "completed",
+      "createdAt": "2025-11-24T15:50:55.294Z"
+    },
+    {
+      "id": 44,
+      "userId": 1,
+      "assignmentId": 1,
+      "filename": "1766081514769-fizzbuzz_17p.zip",
+      "status": "failed",
+      "createdAt": "2025-12-18T18:11:54.777Z"
+    },
+    {
+      "id": 45,
+      "userId": 5,
+      "assignmentId": 1,
+      "filename": "1766082137500-fizzbuzz_50p.zip",
+      "status": "failed",
+      "createdAt": "2025-12-18T18:22:17.503Z"
+    },
+    {
+      "id": 46,
+      "userId": 5,
+      "assignmentId": 1,
+      "filename": "1766082170531-fizzbuzz_67p.zip",
+      "status": "failed",
+      "createdAt": "2025-12-18T18:22:50.534Z"
+    },
+    {
+      "id": 47,
+      "userId": 6,
+      "assignmentId": 1,
+      "filename": "1766158757317-fizzbuzz_17p.zip",
+      "status": "failed",
+      "createdAt": "2025-12-19T15:39:17.323Z"
+    },
+    {
+      "id": 48,
+      "userId": 5,
+      "assignmentId": 2,
+      "filename": "1768054427867-csv_25p.zip",
+      "status": "failed",
+      "createdAt": "2026-01-10T14:13:47.891Z",
+      "score": 0.25
+    },
+    {
+      "id": 49,
+      "userId": 5,
+      "assignmentId": 2,
+      "filename": "1768058114695-csv_100p.zip",
+      "status": "completed",
+      "createdAt": "2026-01-10T15:15:14.700Z",
+      "score": 1
+    },
+    {
+      "id": 50,
+      "userId": 7,
+      "assignmentId": 1,
+      "filename": "1768069205062-fizzbuzz_67p.zip",
+      "status": "completed",
+      "createdAt": "2026-01-10T18:20:05.068Z",
+      "score": 0.6666666666666666
+    },
+    {
+      "id": 51,
+      "userId": 7,
+      "assignmentId": 1,
+      "filename": "1768069242054-fizzbuzz_33p.zip",
+      "status": "completed",
+      "createdAt": "2026-01-10T18:20:42.058Z",
+      "score": 0.3333333333333333
+    },
+    {
+      "id": 52,
+      "userId": 7,
+      "assignmentId": 2,
+      "filename": "1768080528279-csv_100p.zip",
+      "status": "completed",
+      "createdAt": "2026-01-10T21:28:48.288Z",
+      "score": 1
+    },
+    {
+      "id": 53,
+      "userId": 8,
+      "assignmentId": 1,
+      "filename": "1768085694455-fizzbuzz_67p.zip",
+      "status": "completed",
+      "createdAt": "2026-01-10T22:54:54.465Z",
+      "score": 0.6666666666666666
+    },
+    {
+      "id": 54,
+      "userId": 8,
+      "assignmentId": 2,
+      "filename": "1768085715613-csv_75p.zip",
+      "status": "completed",
+      "createdAt": "2026-01-10T22:55:15.616Z",
+      "score": 0.75
+    },
+    {
+      "id": 55,
+      "userId": 8,
+      "assignmentId": 3,
+      "filename": "1768085743036-vector_80p.zip",
+      "status": "completed",
+      "createdAt": "2026-01-10T22:55:43.047Z",
+      "score": 0.8
+    },
+    {
+      "id": 56,
+      "userId": 11,
+      "assignmentId": 1,
+      "filename": "1774089177645-fizzbuzz_33p.zip",
+      "status": "completed",
+      "createdAt": "2026-03-21T10:32:57.654Z",
+      "score": 0.3333333333333333
+    },
+    {
+      "id": 57,
+      "userId": 11,
+      "assignmentId": 1,
+      "filename": "1774089476763-fizzbuzz_33p.zip",
+      "status": "completed",
+      "createdAt": "2026-03-21T10:37:56.771Z",
+      "score": 0.3333333333333333
+    },
+    {
+      "id": 58,
+      "userId": 11,
+      "assignmentId": 2,
+      "filename": "1774129869070-csv_50p.zip",
+      "status": "completed",
+      "createdAt": "2026-03-21T21:51:09.080Z",
+      "score": 0.5
+    },
+    {
+      "id": 59,
+      "userId": 11,
+      "assignmentId": 2,
+      "filename": "1774130279145-csv_100p.zip",
+      "status": "completed",
+      "createdAt": "2026-03-21T21:57:59.156Z",
+      "score": 1
+    },
+    {
+      "id": 60,
+      "userId": 13,
+      "assignmentId": 1,
+      "filename": "1774424268046-csv_25p.zip",
+      "status": "completed",
+      "createdAt": "2026-03-25T07:37:48.055Z",
+      "score": 0
+    },
+    {
+      "id": 61,
+      "userId": 13,
+      "assignmentId": 1,
+      "filename": "1774424302878-csv_50p.zip",
+      "status": "completed",
+      "createdAt": "2026-03-25T07:38:22.882Z",
+      "score": 0
+    },
+    {
+      "id": 62,
+      "userId": 13,
+      "assignmentId": 2,
+      "filename": "1774424772294-csv_25p.zip",
+      "status": "completed",
+      "createdAt": "2026-03-25T07:46:12.312Z",
+      "score": 0.25
+    },
+    {
+      "id": 63,
+      "userId": 14,
+      "assignmentId": 3,
+      "filename": "1775566949328-vector_80p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-07T13:02:29.338Z",
+      "score": 0.8
+    },
+    {
+      "id": 64,
+      "userId": 14,
+      "assignmentId": 3,
+      "filename": "1775572627680-vector_100p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-07T14:37:07.685Z",
+      "score": 1
+    },
+    {
+      "id": 65,
+      "userId": 14,
+      "assignmentId": 1,
+      "filename": "1775574948984-fizzbuzz_50p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-07T15:15:48.987Z",
+      "score": 0.5
+    },
+    {
+      "id": 66,
+      "userId": 5,
+      "assignmentId": 3,
+      "filename": "1776162935662-vector_60p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-14T10:35:35.668Z",
+      "score": 0.6
+    },
+    {
+      "id": 67,
+      "userId": 16,
+      "assignmentId": 1,
+      "filename": "1777189296396-fizzbuzz_33p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-26T07:41:36.406Z",
+      "score": 0.3333333333333333
+    },
+    {
+      "id": 68,
+      "userId": 16,
+      "assignmentId": 2,
+      "filename": "1777274148932-csv_25p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T07:15:48.950Z",
+      "score": 0.25
+    },
+    {
+      "id": 69,
+      "userId": 16,
+      "assignmentId": 1,
+      "filename": "1777279280115-fizzbuzz_33p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T08:41:20.122Z",
+      "score": 0.3333333333333333
+    },
+    {
+      "id": 70,
+      "userId": 16,
+      "assignmentId": 3,
+      "filename": "1777279347447-vector_20p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T08:42:27.451Z",
+      "score": 0.2
+    },
+    {
+      "id": 71,
+      "userId": 16,
+      "assignmentId": 3,
+      "filename": "1777279779458-fizzbuzz_50p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T08:49:39.465Z",
+      "score": 0
+    },
+    {
+      "id": 72,
+      "userId": 16,
+      "assignmentId": 2,
+      "filename": "1777280385733-csv_25p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T08:59:45.737Z",
+      "score": 0.25
+    },
+    {
+      "id": 73,
+      "userId": 18,
+      "assignmentId": 1,
+      "filename": "1777300223338-fizzbuzz_50p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T14:30:23.345Z",
+      "score": 0.5
+    },
+    {
+      "id": 74,
+      "userId": 18,
+      "assignmentId": 1,
+      "filename": "1777300989449-fizzbuzz_17p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T14:43:09.454Z",
+      "score": 0.16666666666666666
+    },
+    {
+      "id": 75,
+      "userId": 19,
+      "assignmentId": 1,
+      "filename": "1777311537670-fizzbuzz_33p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T17:38:57.681Z",
+      "score": 0.3333333333333333
+    },
+    {
+      "id": 76,
+      "userId": 19,
+      "assignmentId": 1,
+      "filename": "1777320152075-fizzbuzz_67p.zip",
+      "status": "completed",
+      "createdAt": "2026-04-27T20:02:32.078Z",
+      "score": 0.6666666666666666
+    },
+    {
+      "id": 77,
+      "userId": 19,
+      "assignmentId": 2,
+      "filename": "1779914664496-csv_50p.zip",
+      "status": "completed",
+      "createdAt": "2026-05-27T20:44:24.504Z",
+      "score": 0.5
+    },
+    {
+      "id": 78,
+      "userId": 19,
+      "assignmentId": 2,
+      "filename": "1779914830571-csv_75p.zip",
+      "status": "completed",
+      "createdAt": "2026-05-27T20:47:10.578Z",
+      "score": 0.75
+    },
+    {
+      "id": 79,
+      "userId": 19,
+      "assignmentId": 3,
+      "filename": "1781021411099-vector_60p.zip",
+      "status": "completed",
+      "createdAt": "2026-06-09T16:10:11.107Z",
+      "score": 0.6
+    },
+    {
+      "id": 80,
+      "userId": 19,
+      "assignmentId": 3,
+      "filename": "1781022156269-vector_60p.zip",
+      "status": "failed",
+      "createdAt": "2026-06-09T16:22:36.276Z"
+    },
+    {
+      "id": 81,
+      "userId": 21,
+      "assignmentId": 1,
+      "filename": "1781873052678-fizzbuzz_33p.zip",
+      "status": "completed",
+      "createdAt": "2026-06-19T12:44:12.682Z",
+      "score": 0.3333333333333333
+    },
+    {
+      "id": 82,
+      "userId": 22,
+      "assignmentId": 1,
+      "filename": "1782054838395-fizzbuzz_2.zip",
+      "status": "completed",
+      "createdAt": "2026-06-21T15:13:58.400Z",
+      "score": 0.16666666666666666
+    },
+    {
+      "id": 83,
+      "userId": 22,
+      "assignmentId": 1,
+      "filename": "1782055224395-fizzbuzz_6.zip",
+      "status": "completed",
+      "createdAt": "2026-06-21T15:20:24.397Z",
+      "score": 1
+    },
+    {
+      "id": 84,
+      "userId": 23,
+      "assignmentId": 1,
+      "filename": "1782158143882-fizzbuzz_3.zip",
+      "status": "completed",
+      "createdAt": "2026-06-22T19:55:43.893Z",
+      "score": 0.3333333333333333
+    },
+    {
+      "id": 85,
+      "userId": 23,
+      "assignmentId": 1,
+      "filename": "1782160750895-fizzbuzz_3.zip",
+      "status": "completed",
+      "createdAt": "2026-06-22T20:39:10.901Z",
+      "score": 0.3333333333333333
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "submissionId": 1,
+      "score": 0.5,
+      "totalTests": 2,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'FizzBuzz' == '0'",
+      "createdAt": "2025-11-17T21:29:29.234Z"
+    },
+    {
+      "id": 2,
+      "submissionId": 2,
+      "score": 0,
+      "totalTests": 1,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_mean: E       AssertionError: solution.py not found in submission",
+      "createdAt": "2025-11-17T21:33:39.948Z"
+    },
+    {
+      "id": 3,
+      "submissionId": 3,
+      "score": 0,
+      "totalTests": 1,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_vector2d.py::test_vector_creation: E       AssertionError: solution.py not found in submission",
+      "createdAt": "2025-11-17T21:34:10.870Z"
+    },
+    {
+      "id": 4,
+      "submissionId": 4,
+      "score": 1,
+      "totalTests": 3,
+      "passedTests": 3,
+      "feedback": "All 3 tests passed!",
+      "createdAt": "2025-11-17T21:41:12.806Z"
+    },
+    {
+      "id": 5,
+      "submissionId": 5,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-17T21:41:25.087Z"
+    },
+    {
+      "id": 6,
+      "submissionId": 6,
+      "score": 1,
+      "totalTests": 5,
+      "passedTests": 5,
+      "feedback": "All 5 tests passed!",
+      "createdAt": "2025-11-17T21:41:36.884Z"
+    },
+    {
+      "id": 7,
+      "submissionId": 7,
+      "score": 1,
+      "totalTests": 4,
+      "passedTests": 4,
+      "feedback": "All 4 tests passed!",
+      "createdAt": "2025-11-17T21:45:36.588Z"
+    },
+    {
+      "id": 8,
+      "submissionId": 8,
+      "score": 1,
+      "totalTests": 3,
+      "passedTests": 3,
+      "feedback": "All 3 tests passed!",
+      "createdAt": "2025-11-17T22:08:07.937Z"
+    },
+    {
+      "id": 9,
+      "submissionId": 9,
+      "score": 0.5,
+      "totalTests": 2,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'FizzBuzz' == '0'",
+      "createdAt": "2025-11-23T21:57:40.048Z"
+    },
+    {
+      "id": 10,
+      "submissionId": 10,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'FizzBuzz' == '0'",
+      "createdAt": "2025-11-23T22:01:02.362Z"
+    },
+    {
+      "id": 11,
+      "submissionId": 11,
+      "score": 0.75,
+      "totalTests": 4,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-23T22:01:34.937Z"
+    },
+    {
+      "id": 12,
+      "submissionId": 12,
+      "score": 1,
+      "totalTests": 5,
+      "passedTests": 5,
+      "feedback": "All 5 tests passed!",
+      "createdAt": "2025-11-23T22:02:13.619Z"
+    },
+    {
+      "id": 13,
+      "submissionId": 13,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'FizzBuzz' == '0'",
+      "createdAt": "2025-11-23T22:03:15.231Z"
+    },
+    {
+      "id": 14,
+      "submissionId": 14,
+      "score": 0.75,
+      "totalTests": 4,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-23T22:09:12.865Z"
+    },
+    {
+      "id": 15,
+      "submissionId": 15,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'FizzBuzz' == '0'",
+      "createdAt": "2025-11-23T22:10:12.595Z"
+    },
+    {
+      "id": 16,
+      "submissionId": 16,
+      "score": 0,
+      "totalTests": 1,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_mean: E       AssertionError: assert 999 == 3.0",
+      "createdAt": "2025-11-24T07:22:54.246Z"
+    },
+    {
+      "id": 17,
+      "submissionId": 17,
+      "score": 0.5,
+      "totalTests": 2,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_median: E       AssertionError: assert 999 == 3.0",
+      "createdAt": "2025-11-24T07:23:02.272Z"
+    },
+    {
+      "id": 18,
+      "submissionId": 18,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-24T07:23:09.520Z"
+    },
+    {
+      "id": 19,
+      "submissionId": 19,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-24T07:23:16.401Z"
+    },
+    {
+      "id": 20,
+      "submissionId": 20,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-24T07:23:23.810Z"
+    },
+    {
+      "id": 21,
+      "submissionId": 21,
+      "score": 0,
+      "totalTests": 1,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_mean: E       AssertionError: assert 999 == 3.0",
+      "createdAt": "2025-11-24T07:36:07.929Z"
+    },
+    {
+      "id": 22,
+      "submissionId": 22,
+      "score": 0.5,
+      "totalTests": 2,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_median: E       AssertionError: assert 999 == 3.0",
+      "createdAt": "2025-11-24T07:36:15.742Z"
+    },
+    {
+      "id": 23,
+      "submissionId": 23,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-24T07:36:22.211Z"
+    },
+    {
+      "id": 24,
+      "submissionId": 24,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-24T07:36:29.362Z"
+    },
+    {
+      "id": 25,
+      "submissionId": 25,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:31: AssertionError",
+      "createdAt": "2025-11-24T07:36:34.994Z"
+    },
+    {
+      "id": 26,
+      "submissionId": 26,
+      "score": 0,
+      "totalTests": 1,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_basic: E       AssertionError: assert 'wrong' == '1'",
+      "createdAt": "2025-11-24T07:38:33.362Z"
+    },
+    {
+      "id": 27,
+      "submissionId": 27,
+      "score": 0,
+      "totalTests": 1,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_basic: E       AssertionError: assert 'wrong' == '1'",
+      "createdAt": "2025-11-24T07:38:40.154Z"
+    },
+    {
+      "id": 28,
+      "submissionId": 28,
+      "score": 0.5,
+      "totalTests": 2,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2025-11-24T07:38:53.153Z"
+    },
+    {
+      "id": 29,
+      "submissionId": 29,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_range: E       AssertionError: assert ['1', 'broken..., 'Fizz', ...] == ['1', '2', 'F..., 'Fizz', ...]",
+      "createdAt": "2025-11-24T07:39:14.781Z"
+    },
+    {
+      "id": 30,
+      "submissionId": 30,
+      "score": 1,
+      "totalTests": 3,
+      "passedTests": 3,
+      "feedback": "All 3 tests passed!",
+      "createdAt": "2025-11-24T07:39:23.894Z"
+    },
+    {
+      "id": 31,
+      "submissionId": 31,
+      "score": 0,
+      "totalTests": 3,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_basic: E       AssertionError: assert 'wrong' == '1'\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'wrong' == '0'\n  • test_fizzbuzz.py::test_range: E       AssertionError: assert ['wrong', 'wr... 'wrong', ...] == ['1', '2', 'F..., 'Fizz', ...]",
+      "createdAt": "2025-11-24T07:45:13.553Z"
+    },
+    {
+      "id": 32,
+      "submissionId": 32,
+      "score": 0,
+      "totalTests": 3,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_basic: E       AssertionError: assert 'wrong' == '1'\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'wrong' == '0'\n  • test_fizzbuzz.py::test_range: E       AssertionError: assert ['wrong', 'wr... 'wrong', ...] == ['1', '2', 'F..., 'Fizz', ...]",
+      "createdAt": "2025-11-24T07:45:22.788Z"
+    },
+    {
+      "id": 33,
+      "submissionId": 33,
+      "score": 0.3333333333333333,
+      "totalTests": 3,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'wrong' == '0'\n  • test_fizzbuzz.py::test_range: E       AssertionError: assert ['1', 'wrong'... 'wrong', ...] == ['1', '2', 'F..., 'Fizz', ...]",
+      "createdAt": "2025-11-24T07:45:30.878Z"
+    },
+    {
+      "id": 34,
+      "submissionId": 34,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_edges: E       AssertionError: assert 'FizzBuzz' == '0'",
+      "createdAt": "2025-11-24T07:45:38.879Z"
+    },
+    {
+      "id": 35,
+      "submissionId": 35,
+      "score": 0.6666666666666666,
+      "totalTests": 3,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_range: E       AssertionError: assert ['1', 'broken..., 'Fizz', ...] == ['1', '2', 'F..., 'Fizz', ...]",
+      "createdAt": "2025-11-24T07:45:49.347Z"
+    },
+    {
+      "id": 36,
+      "submissionId": 36,
+      "score": 1,
+      "totalTests": 3,
+      "passedTests": 3,
+      "feedback": "All 3 tests passed!",
+      "createdAt": "2025-11-24T07:45:57.401Z"
+    },
+    {
+      "id": 37,
+      "submissionId": 37,
+      "score": 0,
+      "totalTests": 4,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_mean: E       AssertionError: assert 999 == 3.0\n  • test_csv_stats.py::test_calculate_median: E       AssertionError: assert 999 == 3.0\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:34: AssertionError",
+      "createdAt": "2025-11-24T07:47:13.259Z"
+    },
+    {
+      "id": 38,
+      "submissionId": 38,
+      "score": 0.25,
+      "totalTests": 4,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_median: E       AssertionError: assert 999 == 3.0\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:34: AssertionError\n  • test_csv_stats.py::test_empty_data: E       AssertionError: assert 999 == 0",
+      "createdAt": "2025-11-24T07:47:21.209Z"
+    },
+    {
+      "id": 39,
+      "submissionId": 39,
+      "score": 0.5,
+      "totalTests": 4,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:34: AssertionError\n  • test_csv_stats.py::test_empty_data: E       AssertionError: assert 999 == 0",
+      "createdAt": "2025-11-24T07:47:27.907Z"
+    },
+    {
+      "id": 40,
+      "submissionId": 40,
+      "score": 0.75,
+      "totalTests": 4,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_empty_data: def test_empty_data():",
+      "createdAt": "2025-11-24T07:47:33.800Z"
+    },
+    {
+      "id": 41,
+      "submissionId": 41,
+      "score": 1,
+      "totalTests": 4,
+      "passedTests": 4,
+      "feedback": "All 4 tests passed!",
+      "createdAt": "2025-11-24T07:47:40.826Z"
+    },
+    {
+      "id": 42,
+      "submissionId": 42,
+      "score": 0.16666666666666666,
+      "totalTests": 6,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_returns_number: E       AssertionError: assert 'wrong' == '1'\n  • test_fizzbuzz.py::test_returns_fizz: E       AssertionError: assert 'wrong' == 'Fizz'\n  • test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'",
+      "createdAt": "2025-11-24T11:03:35.270Z"
+    },
+    {
+      "id": 43,
+      "submissionId": 43,
+      "score": 1,
+      "totalTests": 6,
+      "passedTests": 6,
+      "feedback": "All 6 tests passed!",
+      "createdAt": "2025-11-24T15:51:00.488Z"
+    },
+    {
+      "id": 44,
+      "submissionId": 44,
+      "score": 0.16666666666666666,
+      "totalTests": 6,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_returns_number: E       AssertionError: assert 'wrong' == '1'\n  • test_fizzbuzz.py::test_returns_fizz: E       AssertionError: assert 'wrong' == 'Fizz'\n  • test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'",
+      "createdAt": "2025-12-18T18:12:00.135Z"
+    },
+    {
+      "id": 45,
+      "submissionId": 45,
+      "score": 0.5,
+      "totalTests": 6,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'\n  • test_fizzbuzz.py::test_handles_negative_multiples: E       AssertionError: assert 'wrong' == 'Fizz'",
+      "createdAt": "2025-12-18T18:22:20.001Z"
+    },
+    {
+      "id": 46,
+      "submissionId": 46,
+      "score": 0.6666666666666666,
+      "totalTests": 6,
+      "passedTests": 4,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'\n  • test_fizzbuzz.py::test_handles_negative_multiples: E       AssertionError: assert 'wrong' == 'Fizz'",
+      "createdAt": "2025-12-18T18:22:52.862Z"
+    },
+    {
+      "id": 47,
+      "submissionId": 47,
+      "score": 0.16666666666666666,
+      "totalTests": 6,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_fizzbuzz.py::test_returns_number: E       AssertionError: assert 'wrong' == '1'\n  • test_fizzbuzz.py::test_returns_fizz: E       AssertionError: assert 'wrong' == 'Fizz'\n  • test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'",
+      "createdAt": "2025-12-19T15:39:21.440Z"
+    },
+    {
+      "id": 48,
+      "submissionId": 48,
+      "score": 0.25,
+      "totalTests": 4,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • test_csv_stats.py::test_calculate_median: E       AssertionError: assert 999 == 3.0\n  • test_csv_stats.py::test_calculate_std: C:\\FH\\semester_5\\ProjektArbeit\\BA\\tasks\\csv-stats\\tests\\test_csv_stats.py:34: AssertionError\n  • test_csv_stats.py::test_empty_data: E       AssertionError: assert 999 == 0",
+      "createdAt": "2026-01-10T14:13:56.232Z"
+    },
+    {
+      "id": 49,
+      "submissionId": 49,
+      "score": 1,
+      "totalTests": 4,
+      "passedTests": 4,
+      "feedback": "All 4 tests passed!",
+      "createdAt": "2026-01-10T15:15:20.109Z"
+    },
+    {
+      "id": 50,
+      "submissionId": 50,
+      "score": 0.6666666666666666,
+      "totalTests": 6,
+      "passedTests": 4,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'\n  • tests/test_fizzbuzz.py::test_handles_negative_multiples: E       AssertionError: assert 'wrong' == 'Fizz'",
+      "createdAt": "2026-01-10T18:20:11.242Z"
+    },
+    {
+      "id": 51,
+      "submissionId": 51,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-01-10T18:20:46.765Z"
+    },
+    {
+      "id": 52,
+      "submissionId": 52,
+      "score": 1,
+      "totalTests": 4,
+      "passedTests": 4,
+      "feedback": "All 4 tests passed!",
+      "createdAt": "2026-01-10T21:28:53.904Z"
+    },
+    {
+      "id": 53,
+      "submissionId": 53,
+      "score": 0.6666666666666666,
+      "totalTests": 6,
+      "passedTests": 4,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'\n  • tests/test_fizzbuzz.py::test_handles_negative_multiples: E       AssertionError: assert 'wrong' == 'Fizz'",
+      "createdAt": "2026-01-10T22:54:59.832Z"
+    },
+    {
+      "id": 54,
+      "submissionId": 54,
+      "score": 0.75,
+      "totalTests": 4,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • tests/test_csv_stats.py::test_empty_data: def test_empty_data():",
+      "createdAt": "2026-01-10T22:55:20.706Z"
+    },
+    {
+      "id": 55,
+      "submissionId": 55,
+      "score": 0.8,
+      "totalTests": 5,
+      "passedTests": 4,
+      "feedback": "Failed tests:\n  • tests/test_vector2d.py::test_vector_dot_product: def test_vector_dot_product():",
+      "createdAt": "2026-01-10T22:55:48.690Z"
+    },
+    {
+      "id": 56,
+      "submissionId": 56,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-03-21T10:33:05.856Z"
+    },
+    {
+      "id": 57,
+      "submissionId": 57,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-03-21T10:38:02.300Z"
+    },
+    {
+      "id": 58,
+      "submissionId": 58,
+      "score": 0.5,
+      "totalTests": 4,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_csv_stats.py::test_calculate_std: tests\\test_csv_stats.py:34: AssertionError\n  • tests/test_csv_stats.py::test_empty_data: E       AssertionError: assert 999 == 0",
+      "createdAt": "2026-03-21T21:51:14.761Z"
+    },
+    {
+      "id": 59,
+      "submissionId": 59,
+      "score": 1,
+      "totalTests": 4,
+      "passedTests": 4,
+      "feedback": "All 4 tests passed!",
+      "createdAt": "2026-03-21T21:58:04.808Z"
+    },
+    {
+      "id": 60,
+      "submissionId": 60,
+      "score": 0,
+      "totalTests": 6,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_number: def test_returns_number():\n  • tests/test_fizzbuzz.py::test_returns_fizz: def test_returns_fizz():\n  • tests/test_fizzbuzz.py::test_returns_buzz: def test_returns_buzz():",
+      "createdAt": "2026-03-25T07:37:55.666Z"
+    },
+    {
+      "id": 61,
+      "submissionId": 61,
+      "score": 0,
+      "totalTests": 6,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_number: def test_returns_number():\n  • tests/test_fizzbuzz.py::test_returns_fizz: def test_returns_fizz():\n  • tests/test_fizzbuzz.py::test_returns_buzz: def test_returns_buzz():",
+      "createdAt": "2026-03-25T07:38:28.341Z"
+    },
+    {
+      "id": 62,
+      "submissionId": 62,
+      "score": 0.25,
+      "totalTests": 4,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • tests/test_csv_stats.py::test_calculate_median: E       AssertionError: assert 999 == 3.0\n  • tests/test_csv_stats.py::test_calculate_std: tests\\test_csv_stats.py:34: AssertionError\n  • tests/test_csv_stats.py::test_empty_data: E       AssertionError: assert 999 == 0",
+      "createdAt": "2026-03-25T07:46:17.956Z"
+    },
+    {
+      "id": 63,
+      "submissionId": 63,
+      "score": 0.8,
+      "totalTests": 5,
+      "passedTests": 4,
+      "feedback": "Failed tests:\n  • tests/test_vector2d.py::test_vector_dot_product: def test_vector_dot_product():",
+      "createdAt": "2026-04-07T13:02:36.006Z"
+    },
+    {
+      "id": 64,
+      "submissionId": 64,
+      "score": 1,
+      "totalTests": 5,
+      "passedTests": 5,
+      "feedback": "All 5 tests passed!",
+      "createdAt": "2026-04-07T14:37:12.471Z"
+    },
+    {
+      "id": 65,
+      "submissionId": 65,
+      "score": 0.5,
+      "totalTests": 6,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'\n  • tests/test_fizzbuzz.py::test_handles_negative_multiples: E       AssertionError: assert 'wrong' == 'Fizz'",
+      "createdAt": "2026-04-07T15:15:53.901Z"
+    },
+    {
+      "id": 66,
+      "submissionId": 66,
+      "score": 0.6,
+      "totalTests": 5,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • tests/test_vector2d.py::test_vector_scalar_multiplication: def test_vector_scalar_multiplication():\n  • tests/test_vector2d.py::test_vector_dot_product: def test_vector_dot_product():",
+      "createdAt": "2026-04-14T10:35:42.235Z"
+    },
+    {
+      "id": 67,
+      "submissionId": 67,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-04-26T07:41:43.308Z"
+    },
+    {
+      "id": 68,
+      "submissionId": 68,
+      "score": 0.25,
+      "totalTests": 4,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • tests/test_csv_stats.py::test_calculate_median: E       AssertionError: assert 999 == 3.0\n  • tests/test_csv_stats.py::test_calculate_std: tests\\test_csv_stats.py:34: AssertionError\n  • tests/test_csv_stats.py::test_empty_data: E       AssertionError: assert 999 == 0",
+      "createdAt": "2026-04-27T07:15:56.216Z"
+    },
+    {
+      "id": 69,
+      "submissionId": 69,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-04-27T08:41:27.373Z"
+    },
+    {
+      "id": 70,
+      "submissionId": 70,
+      "score": 0.2,
+      "totalTests": 5,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • tests/test_vector2d.py::test_vector_addition: def test_vector_addition():\n  • tests/test_vector2d.py::test_vector_magnitude: def test_vector_magnitude():\n  • tests/test_vector2d.py::test_vector_scalar_multiplication: def test_vector_scalar_multiplication():",
+      "createdAt": "2026-04-27T08:42:32.990Z"
+    },
+    {
+      "id": 71,
+      "submissionId": 71,
+      "score": 0,
+      "totalTests": 5,
+      "passedTests": 0,
+      "feedback": "Failed tests:\n  • tests/test_vector2d.py::test_vector_creation: def test_vector_creation():\n  • tests/test_vector2d.py::test_vector_addition: def test_vector_addition():\n  • tests/test_vector2d.py::test_vector_magnitude: def test_vector_magnitude():",
+      "createdAt": "2026-04-27T08:49:45.124Z"
+    },
+    {
+      "id": 72,
+      "submissionId": 72,
+      "score": 0.25,
+      "totalTests": 4,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • tests/test_csv_stats.py::test_calculate_median: E       AssertionError: assert 999 == 3.0\n  • tests/test_csv_stats.py::test_calculate_std: tests\\test_csv_stats.py:34: AssertionError\n  • tests/test_csv_stats.py::test_empty_data: E       AssertionError: assert 999 == 0",
+      "createdAt": "2026-04-27T08:59:51.220Z"
+    },
+    {
+      "id": 73,
+      "submissionId": 73,
+      "score": 0.5,
+      "totalTests": 6,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'\n  • tests/test_fizzbuzz.py::test_handles_negative_multiples: E       AssertionError: assert 'wrong' == 'Fizz'",
+      "createdAt": "2026-04-27T14:30:29.278Z"
+    },
+    {
+      "id": 74,
+      "submissionId": 74,
+      "score": 0.16666666666666666,
+      "totalTests": 6,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_number: E       AssertionError: assert 'wrong' == '1'\n  • tests/test_fizzbuzz.py::test_returns_fizz: E       AssertionError: assert 'wrong' == 'Fizz'\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'",
+      "createdAt": "2026-04-27T14:43:14.764Z"
+    },
+    {
+      "id": 75,
+      "submissionId": 75,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-04-27T17:39:03.327Z"
+    },
+    {
+      "id": 76,
+      "submissionId": 76,
+      "score": 0.6666666666666666,
+      "totalTests": 6,
+      "passedTests": 4,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'\n  • tests/test_fizzbuzz.py::test_handles_negative_multiples: E       AssertionError: assert 'wrong' == 'Fizz'",
+      "createdAt": "2026-04-27T20:02:36.824Z"
+    },
+    {
+      "id": 77,
+      "submissionId": 77,
+      "score": 0.5,
+      "totalTests": 4,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_csv_stats.py::test_calculate_std: tests\\test_csv_stats.py:34: AssertionError\n  • tests/test_csv_stats.py::test_empty_data: E       AssertionError: assert 999 == 0",
+      "createdAt": "2026-05-27T20:44:32.895Z"
+    },
+    {
+      "id": 78,
+      "submissionId": 78,
+      "score": 0.75,
+      "totalTests": 4,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • tests/test_csv_stats.py::test_empty_data: def test_empty_data():",
+      "createdAt": "2026-05-27T20:47:15.916Z"
+    },
+    {
+      "id": 79,
+      "submissionId": 79,
+      "score": 0.6,
+      "totalTests": 5,
+      "passedTests": 3,
+      "feedback": "Failed tests:\n  • tests/test_vector2d.py::test_vector_scalar_multiplication: def test_vector_scalar_multiplication():\n  • tests/test_vector2d.py::test_vector_dot_product: def test_vector_dot_product():",
+      "createdAt": "2026-06-09T16:10:16.922Z"
+    },
+    {
+      "id": 80,
+      "submissionId": 81,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-06-19T12:44:18.318Z"
+    },
+    {
+      "id": 81,
+      "submissionId": 82,
+      "score": 0.16666666666666666,
+      "totalTests": 6,
+      "passedTests": 1,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_number: E       AssertionError: assert 'wrong' == '1'\n  • tests/test_fizzbuzz.py::test_returns_fizz: E       AssertionError: assert 'wrong' == 'Fizz'\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'",
+      "createdAt": "2026-06-21T15:14:04.595Z"
+    },
+    {
+      "id": 82,
+      "submissionId": 83,
+      "score": 1,
+      "totalTests": 6,
+      "passedTests": 6,
+      "feedback": "All 6 tests passed!",
+      "createdAt": "2026-06-21T15:20:29.057Z"
+    },
+    {
+      "id": 83,
+      "submissionId": 84,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-06-22T19:55:50.277Z"
+    },
+    {
+      "id": 84,
+      "submissionId": 85,
+      "score": 0.3333333333333333,
+      "totalTests": 6,
+      "passedTests": 2,
+      "feedback": "Failed tests:\n  • tests/test_fizzbuzz.py::test_returns_buzz: E       AssertionError: assert 'wrong' == 'Buzz'\n  • tests/test_fizzbuzz.py::test_returns_fizzbuzz: E       AssertionError: assert 'wrong' == 'FizzBuzz'\n  • tests/test_fizzbuzz.py::test_handles_zero: E       AssertionError: assert 'wrong' == '0'",
+      "createdAt": "2026-06-22T20:39:15.874Z"
+    }
+  ],
+  "reflections": [
+    {
+      "id": 1,
+      "submissionId": 57,
+      "assignmentId": 1,
+      "userId": 11,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": 50,
+      "reflectedOnApproach": null,
+      "createdAt": "2026-03-21T10:38:09.392Z",
+      "logicalCheck": null,
+      "teacherNotes": "",
+      "assessedAt": "2026-03-21T21:59:16.137Z",
+      "assessedBy": 10
+    },
+    {
+      "id": 2,
+      "submissionId": 58,
+      "assignmentId": 2,
+      "userId": 11,
+      "learnedText": "jkjh",
+      "difficultiesText": "kiu",
+      "wroteCodeMyself": 4,
+      "aiToolUsage": "Often",
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": 64,
+      "reflectedOnApproach": 5,
+      "createdAt": "2026-03-21T21:51:42.110Z"
+    },
+    {
+      "id": 3,
+      "submissionId": 59,
+      "assignmentId": 2,
+      "userId": 11,
+      "learnedText": "sdr",
+      "difficultiesText": "hju",
+      "wroteCodeMyself": 2,
+      "aiToolUsage": "Sometimes",
+      "understoodGeneratedCode": 4,
+      "ownVsExternalPercent": 50,
+      "reflectedOnApproach": 5,
+      "createdAt": "2026-03-21T21:58:16.541Z"
+    },
+    {
+      "id": 4,
+      "submissionId": 60,
+      "assignmentId": 1,
+      "userId": 13,
+      "reflectionAttempt": 1,
+      "learnedText": "ert",
+      "difficultiesText": "hki",
+      "wroteCodeMyself": 2,
+      "aiToolUsage": "Sometimes",
+      "understoodGeneratedCode": 2,
+      "ownVsExternalPercent": 37,
+      "reflectedOnApproach": 5,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-03-25T07:38:06.979Z"
+    },
+    {
+      "id": 5,
+      "submissionId": 61,
+      "assignmentId": 1,
+      "userId": 13,
+      "reflectionAttempt": 2,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": null,
+      "reflectedOnApproach": null,
+      "revisionChangeText": "hiz",
+      "revisionUnderstandText": "huz",
+      "revisionNextIterationText": "oiu",
+      "createdAt": "2026-03-25T07:38:34.490Z"
+    },
+    {
+      "id": 6,
+      "submissionId": 62,
+      "assignmentId": 2,
+      "userId": 13,
+      "reflectionAttempt": 1,
+      "learnedText": "23",
+      "difficultiesText": "ui",
+      "wroteCodeMyself": 2,
+      "aiToolUsage": "Never",
+      "understoodGeneratedCode": 4,
+      "ownVsExternalPercent": 50,
+      "reflectedOnApproach": 4,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-03-25T07:46:28.101Z"
+    },
+    {
+      "id": 7,
+      "submissionId": 63,
+      "assignmentId": 3,
+      "userId": 14,
+      "reflectionAttempt": 1,
+      "learnedText": "I learned how to structure a Vector2D class with clear methods for addition, subtraction, and scaling. I also learned to pay attention to method naming and return values so the tests can call functions exactly as expected.",
+      "difficultiesText": "At first, I mixed tuple-based and object-based returns, which caused test failures. I also had trouble with floating-point comparison and forgot to handle one edge case in normalization.",
+      "wroteCodeMyself": 4,
+      "aiToolUsage": "Often",
+      "understoodGeneratedCode": 4,
+      "ownVsExternalPercent": 66,
+      "reflectedOnApproach": 4,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-04-07T13:07:48.665Z"
+    },
+    {
+      "id": 8,
+      "submissionId": 66,
+      "assignmentId": 3,
+      "userId": 5,
+      "reflectionAttempt": 1,
+      "learnedText": "dg",
+      "difficultiesText": "ad",
+      "wroteCodeMyself": 3,
+      "aiToolUsage": "Often",
+      "understoodGeneratedCode": 3,
+      "ownVsExternalPercent": 50,
+      "reflectedOnApproach": 3,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-04-14T10:36:02.112Z"
+    },
+    {
+      "id": 9,
+      "submissionId": 68,
+      "assignmentId": 2,
+      "userId": 16,
+      "reflectionAttempt": 1,
+      "learnedText": "we",
+      "difficultiesText": "we",
+      "wroteCodeMyself": 2,
+      "aiToolUsage": "Never",
+      "understoodGeneratedCode": 3,
+      "ownVsExternalPercent": 50,
+      "reflectedOnApproach": 4,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-04-27T07:16:09.037Z"
+    },
+    {
+      "id": 10,
+      "submissionId": 69,
+      "assignmentId": 1,
+      "userId": 16,
+      "reflectionAttempt": 2,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": null,
+      "reflectedOnApproach": null,
+      "revisionChangeText": "dd",
+      "revisionUnderstandText": "dd",
+      "revisionNextIterationText": "ff",
+      "createdAt": "2026-04-27T08:42:12.424Z"
+    },
+    {
+      "id": 11,
+      "submissionId": 70,
+      "assignmentId": 3,
+      "userId": 16,
+      "reflectionAttempt": 1,
+      "learnedText": "we",
+      "difficultiesText": "we",
+      "wroteCodeMyself": 2,
+      "aiToolUsage": "Never",
+      "understoodGeneratedCode": 2,
+      "ownVsExternalPercent": 50,
+      "reflectedOnApproach": 4,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-04-27T08:43:11.694Z"
+    },
+    {
+      "id": 12,
+      "submissionId": 71,
+      "assignmentId": 3,
+      "userId": 16,
+      "reflectionAttempt": 2,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": null,
+      "reflectedOnApproach": null,
+      "revisionChangeText": "aa",
+      "revisionUnderstandText": "ss",
+      "revisionNextIterationText": "ff",
+      "createdAt": "2026-04-27T08:51:07.208Z"
+    },
+    {
+      "id": 13,
+      "submissionId": 73,
+      "assignmentId": 1,
+      "userId": 18,
+      "reflectionAttempt": 1,
+      "learnedText": "hjh",
+      "difficultiesText": "kkj",
+      "wroteCodeMyself": 3,
+      "aiToolUsage": "Sometimes",
+      "understoodGeneratedCode": 3,
+      "ownVsExternalPercent": 54,
+      "reflectedOnApproach": 4,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-04-27T14:35:12.743Z",
+      "logicalCheck": "logical",
+      "teacherNotes": "good",
+      "assessedAt": "2026-04-27T15:00:54.936Z",
+      "assessedBy": 17
+    },
+    {
+      "id": 14,
+      "submissionId": 74,
+      "assignmentId": 1,
+      "userId": 18,
+      "reflectionAttempt": 2,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": null,
+      "reflectedOnApproach": null,
+      "revisionChangeText": "des",
+      "revisionUnderstandText": "fd",
+      "revisionNextIterationText": "fg",
+      "createdAt": "2026-04-27T14:43:31.298Z",
+      "logicalCheck": "logical",
+      "teacherNotes": "good answer",
+      "assessedAt": "2026-04-27T14:54:49.710Z",
+      "assessedBy": 17
+    },
+    {
+      "id": 15,
+      "submissionId": 75,
+      "assignmentId": 1,
+      "userId": 19,
+      "reflectionAttempt": 1,
+      "learnedText": " I learned to order FizzBuzz conditions correctly and return strings consistently, including negatives and \"0\" for zero.",
+      "difficultiesText": "I first got wrong output for numbers divisible by both 3 and 5, and I initially handled 0 incorrectly.",
+      "wroteCodeMyself": 4,
+      "aiToolUsage": "Sometimes",
+      "understoodGeneratedCode": 4,
+      "ownVsExternalPercent": 79,
+      "reflectedOnApproach": 4,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-04-27T17:52:57.837Z",
+      "logicalCheck": "logical",
+      "teacherNotes": "You correctly identified condition-order and zero-handling issues; next time add one concrete code change you applied.",
+      "assessedAt": "2026-04-27T19:56:57.816Z",
+      "assessedBy": 2
+    },
+    {
+      "id": 16,
+      "submissionId": 76,
+      "assignmentId": 1,
+      "userId": 19,
+      "reflectionAttempt": 2,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": null,
+      "reflectedOnApproach": null,
+      "revisionChangeText": "tz",
+      "revisionUnderstandText": "zu",
+      "revisionNextIterationText": "ii",
+      "createdAt": "2026-04-27T20:05:32.690Z"
+    },
+    {
+      "id": 17,
+      "submissionId": 77,
+      "assignmentId": 2,
+      "userId": 19,
+      "reflectionAttempt": 1,
+      "learnedText": "23",
+      "difficultiesText": "23",
+      "wroteCodeMyself": 2,
+      "aiToolUsage": "Sometimes",
+      "understoodGeneratedCode": 2,
+      "ownVsExternalPercent": 71,
+      "reflectedOnApproach": 3,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-05-27T20:46:49.559Z"
+    },
+    {
+      "id": 18,
+      "submissionId": 79,
+      "assignmentId": 3,
+      "userId": 19,
+      "reflectionAttempt": 1,
+      "learnedText": "I learned how to structure my solution more clearly.",
+      "difficultiesText": "I had trouble with edge cases and test expectations.",
+      "wroteCodeMyself": 3,
+      "aiToolUsage": "Often",
+      "understoodGeneratedCode": 4,
+      "ownVsExternalPercent": 50,
+      "reflectedOnApproach": 3,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-06-09T16:11:37.959Z"
+    },
+    {
+      "id": 19,
+      "submissionId": 80,
+      "assignmentId": 3,
+      "userId": 19,
+      "reflectionAttempt": 2,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": null,
+      "reflectedOnApproach": null,
+      "revisionChangeText": "I refactored the validation logic and fixed edge-case handling. This should improve correctness and reduce runtime errors",
+      "revisionUnderstandText": "I now better understand the data flow and test expectations. I’m still not fully confident about optimizing performance for larger inputs.",
+      "revisionNextIterationText": "I would add more unit tests and improve error messages to make debugging easier.",
+      "createdAt": "2026-06-09T16:23:57.695Z"
+    },
+    {
+      "id": 20,
+      "submissionId": 82,
+      "assignmentId": 1,
+      "userId": 22,
+      "reflectionAttempt": 1,
+      "learnedText": "I learned how condition order affects correctness in FizzBuzz.",
+      "difficultiesText": "I got the condition order wrong.",
+      "wroteCodeMyself": 3,
+      "aiToolUsage": "Sometimes",
+      "understoodGeneratedCode": 4,
+      "ownVsExternalPercent": 50,
+      "reflectedOnApproach": 4,
+      "revisionChangeText": "",
+      "revisionUnderstandText": "",
+      "revisionNextIterationText": "",
+      "createdAt": "2026-06-21T15:19:00.726Z"
+    },
+    {
+      "id": 21,
+      "submissionId": 83,
+      "assignmentId": 1,
+      "userId": 22,
+      "reflectionAttempt": 2,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": null,
+      "reflectedOnApproach": null,
+      "revisionChangeText": "I fixed the loop boundaries.",
+      "revisionUnderstandText": "I now understand that condition priority is the key part of FizzBuzz.\nWhat is still unclear for me is how to design stronger edge-case tests on my own.",
+      "revisionNextIterationText": "I would add explicit unit tests for boundary values.",
+      "createdAt": "2026-06-21T15:23:59.251Z"
+    },
+    {
+      "submissionId": 85,
+      "assignmentId": 1,
+      "userId": 23,
+      "reflectionAttempt": 2,
+      "learnedText": "",
+      "difficultiesText": "",
+      "wroteCodeMyself": null,
+      "aiToolUsage": null,
+      "understoodGeneratedCode": null,
+      "ownVsExternalPercent": null,
+      "reflectedOnApproach": null,
+      "revisionChangeText": "i try to better the faild test",
+      "revisionUnderstandText": "i can now design a model to provide labels",
+      "revisionNextIterationText": "i would learn better the code",
+      "steps": [
+        {
+          "questionKey": "revisionChangeText",
+          "question": "What did you change after feedback and reflection, and why should that improve your solution?",
+          "answer": "i try to better the faild test",
+          "source": "fixed"
+        },
+        {
+          "questionKey": "revisionUnderstandText",
+          "question": "Compared to your first submission, what do you understand better now—and what is still unclear?",
+          "answer": "i can now design a model to provide labels",
+          "source": "fixed"
+        },
+        {
+          "questionKey": "ai_followup_1",
+          "question": "Given that multiple tests failed for the 'fizzbuzz' function in your second submission, could you explain why the expected output was incorrect for inputs like 15 or 30?",
+          "answer": "30",
+          "source": "ai",
+          "aiMeta": {
+            "question": "Given that multiple tests failed for the 'fizzbuzz' function in your second submission, could you explain why the expected output was incorrect for inputs like 15 or 30?",
+            "targetsConcept": "fizzbuzz logic",
+            "rationale": "Your changes after feedback and reflection didn't address the FizzBuzz rules clearly."
+          }
+        },
+        {
+          "questionKey": "ai_probe_2",
+          "question": "Can you provide more details on what changes you made in your second submission, and specifically how those changes addressed the issues with the 'fizzbuzz' function that failed for inputs like 15 or 30?",
+          "answer": "i dont know",
+          "source": "ai",
+          "aiMeta": {
+            "question": "Can you provide more details on what changes you made in your second submission, and specifically how those changes addressed the issues with the 'fizzbuzz' function that failed for inputs like 15 or 30?",
+            "targetsConcept": "Resilient FizzBuzz helper implementation",
+            "rationale": "To ensure a clear understanding of your thought process and solution improvements.",
+            "probeReason": "The answer only provides a single number without any explanation, which does not address the question's request for an explanation of why the expected output was incorrect."
+          }
+        },
+        {
+          "questionKey": "revisionNextIterationText",
+          "question": "If you had one more iteration, what would you still change and why?",
+          "answer": "i would learn better the code",
+          "source": "fixed"
+        }
+      ],
+      "qualityFlags": [
+        "off_topic",
+        "shallow"
+      ],
+      "createdAt": "2026-06-22T20:45:04.148Z",
+      "id": 22
+    }
+  ],
+  "reflectionSessions": [
+    {
+      "submissionId": 84,
+      "assignmentId": 1,
+      "userId": 23,
+      "attemptNumber": 1,
+      "status": "in_progress",
+      "phase": "question",
+      "currentStepIndex": 0,
+      "aiFollowUpCount": 1,
+      "probeUsed": false,
+      "qualityFlags": [],
+      "steps": [
+        {
+          "questionKey": "learnedText",
+          "question": "What did you learn from this exercise?",
+          "source": "fixed",
+          "answer": "123",
+          "stepIndex": 0,
+          "aiMeta": null,
+          "answeredAt": "2026-06-22T19:56:02.947Z"
+        },
+        {
+          "questionKey": "difficultiesText",
+          "question": "What difficulties did you encounter while solving the task?",
+          "source": "fixed",
+          "answer": "i coud not breack the problem",
+          "stepIndex": 1,
+          "aiMeta": null,
+          "answeredAt": "2026-06-22T19:56:48.348Z"
+        }
+      ],
+      "context": {
+        "assignment": {
+          "id": 1,
+          "title": "FizzBuzz",
+          "slug": "fizzbuzz",
+          "description": "Implement a resilient FizzBuzz helper that returns the expected label for any integer input.",
+          "details": [
+            "Expose a function fizzbuzz(n) inside solution.py. The grader imports this function directly.",
+            "Return 'Fizz' for multiples of 3, 'Buzz' for multiples of 5, and 'FizzBuzz' when both rules apply.",
+            "Represent all other values as strings of the original number, including negatives.",
+            "Treat zero as a special case that returns the string '0'."
+          ],
+          "origin": "builtin"
+        },
+        "priorReflection": null
+      },
+      "pendingQuestion": {
+        "questionKey": "ai_followup_1",
+        "question": "Your solution failed to pass all test cases, including one where n = -1. Can you explain why your function returned '-1' instead of 'Fizz'?",
+        "source": "ai",
+        "stepIndex": 2,
+        "aiMeta": {
+          "question": "Your solution failed to pass all test cases, including one where n = -1. Can you explain why your function returned '-1' instead of 'Fizz'?",
+          "targetsConcept": "Implementing FizzBuzz logic for negative numbers",
+          "rationale": "Recall that multiples of 3 should return 'Fizz', regardless of the sign of the input."
+        }
+      },
+      "createdAt": "2026-06-22T19:55:44.023Z",
+      "updatedAt": "2026-06-22T19:56:48.348Z",
+      "id": 1
+    },
+    {
+      "submissionId": 85,
+      "assignmentId": 1,
+      "userId": 23,
+      "attemptNumber": 2,
+      "status": "completed",
+      "phase": "complete",
+      "currentStepIndex": 0,
+      "aiFollowUpCount": 2,
+      "probeUsed": true,
+      "qualityFlags": [
+        "off_topic",
+        "shallow"
+      ],
+      "steps": [
+        {
+          "questionKey": "revisionChangeText",
+          "question": "What did you change after feedback and reflection, and why should that improve your solution?",
+          "source": "fixed",
+          "answer": "i try to better the faild test",
+          "stepIndex": 0,
+          "aiMeta": null,
+          "answeredAt": "2026-06-22T20:39:42.973Z"
+        },
+        {
+          "questionKey": "revisionUnderstandText",
+          "question": "Compared to your first submission, what do you understand better now—and what is still unclear?",
+          "source": "fixed",
+          "answer": "i can now design a model to provide labels",
+          "stepIndex": 1,
+          "aiMeta": null,
+          "answeredAt": "2026-06-22T20:40:15.762Z"
+        },
+        {
+          "questionKey": "ai_followup_1",
+          "question": "Given that multiple tests failed for the 'fizzbuzz' function in your second submission, could you explain why the expected output was incorrect for inputs like 15 or 30?",
+          "source": "ai",
+          "answer": "30",
+          "stepIndex": 2,
+          "aiMeta": {
+            "question": "Given that multiple tests failed for the 'fizzbuzz' function in your second submission, could you explain why the expected output was incorrect for inputs like 15 or 30?",
+            "targetsConcept": "fizzbuzz logic",
+            "rationale": "Your changes after feedback and reflection didn't address the FizzBuzz rules clearly."
+          },
+          "answeredAt": "2026-06-22T20:41:23.744Z"
+        },
+        {
+          "questionKey": "ai_probe_2",
+          "question": "Can you provide more details on what changes you made in your second submission, and specifically how those changes addressed the issues with the 'fizzbuzz' function that failed for inputs like 15 or 30?",
+          "source": "ai",
+          "answer": "i dont know",
+          "stepIndex": 3,
+          "aiMeta": {
+            "question": "Can you provide more details on what changes you made in your second submission, and specifically how those changes addressed the issues with the 'fizzbuzz' function that failed for inputs like 15 or 30?",
+            "targetsConcept": "Resilient FizzBuzz helper implementation",
+            "rationale": "To ensure a clear understanding of your thought process and solution improvements.",
+            "probeReason": "The answer only provides a single number without any explanation, which does not address the question's request for an explanation of why the expected output was incorrect."
+          },
+          "answeredAt": "2026-06-22T20:44:40.381Z"
+        },
+        {
+          "questionKey": "revisionNextIterationText",
+          "question": "If you had one more iteration, what would you still change and why?",
+          "source": "fixed",
+          "answer": "i would learn better the code",
+          "stepIndex": 4,
+          "aiMeta": null,
+          "answeredAt": "2026-06-22T20:45:04.133Z"
+        }
+      ],
+      "context": {
+        "assignment": {
+          "id": 1,
+          "title": "FizzBuzz",
+          "slug": "fizzbuzz",
+          "description": "Implement a resilient FizzBuzz helper that returns the expected label for any integer input.",
+          "details": [
+            "Expose a function fizzbuzz(n) inside solution.py. The grader imports this function directly.",
+            "Return 'Fizz' for multiples of 3, 'Buzz' for multiples of 5, and 'FizzBuzz' when both rules apply.",
+            "Represent all other values as strings of the original number, including negatives.",
+            "Treat zero as a special case that returns the string '0'."
+          ],
+          "origin": "builtin"
+        },
+        "priorReflection": null
+      },
+      "pendingQuestion": null,
+      "createdAt": "2026-06-22T20:39:10.934Z",
+      "updatedAt": "2026-06-22T20:45:04.148Z",
+      "id": 2,
+      "completedAt": "2026-06-22T20:45:04.148Z"
+    }
+  ],
+  "tutorChatSessions": [
+    {
+      "userId": 23,
+      "assignmentId": 1,
+      "assignmentTitle": "FizzBuzz",
+      "status": "active",
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Hi! I am your ACA tutor for \"FizzBuzz\". I can help with hints and guiding questions while you work. I will not give you the full solution — ask me about concepts, debugging steps, or how to approach a requirement.",
+          "createdAt": "2026-06-22T21:42:52.196Z"
+        }
+      ],
+      "createdAt": "2026-06-22T21:42:52.196Z",
+      "updatedAt": "2026-06-22T21:42:52.196Z",
+      "id": 1
+    },
+    {
+      "userId": 23,
+      "assignmentId": 2,
+      "assignmentTitle": "CSV Statistics",
+      "status": "active",
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Hi! I am your ACA tutor for \"CSV Statistics\". I can help with hints and guiding questions while you work. I will not give you the full solution — ask me about concepts, debugging steps, or how to approach a requirement.",
+          "createdAt": "2026-06-22T21:42:59.386Z"
+        },
+        {
+          "role": "user",
+          "content": "please tell me how can i start to solve this problem?",
+          "createdAt": "2026-06-22T21:43:40.190Z"
+        },
+        {
+          "role": "assistant",
+          "content": "Let's break it down. To get started, focus on one function at a time. Begin with `calculate_mean(values)`. Think about the basic formula for calculating the mean (average). It's the sum of all values divided by the total count of values.\n\nConsider what needs to be done when the input list is empty (`values == []`). What return value makes sense in this case, according to requirement 3?",
+          "createdAt": "2026-06-22T21:44:12.281Z"
+        }
+      ],
+      "createdAt": "2026-06-22T21:42:59.386Z",
+      "updatedAt": "2026-06-22T21:44:12.281Z",
+      "id": 2
+    },
+    {
+      "userId": 23,
+      "assignmentId": 3,
+      "assignmentTitle": "Vector2D",
+      "status": "active",
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Hi! I am your ACA tutor for \"Vector2D\". I can help with hints and guiding questions while you work. I will not give you the full solution — ask me about concepts, debugging steps, or how to approach a requirement.",
+          "createdAt": "2026-06-22T21:45:14.732Z"
+        }
+      ],
+      "createdAt": "2026-06-22T21:45:14.732Z",
+      "updatedAt": "2026-06-22T21:45:14.732Z",
+      "id": 3
+    }
+  ]
+}
